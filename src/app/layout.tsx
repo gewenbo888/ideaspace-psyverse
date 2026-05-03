@@ -1,0 +1,73 @@
+import type { Metadata } from "next";
+import { Space_Grotesk, Inter, JetBrains_Mono } from "next/font/google";
+import Script from "next/script";
+import { IdeaProvider } from "@/lib/providers";
+import { Nav } from "@/components/Nav";
+import { Footer } from "@/components/Footer";
+import "./globals.css";
+
+const grotesk = Space_Grotesk({ subsets: ["latin"], variable: "--font-grotesk", display: "swap" });
+const inter = Inter({ subsets: ["latin"], variable: "--font-inter", display: "swap" });
+const mono = JetBrains_Mono({ subsets: ["latin"], variable: "--font-mono", display: "swap" });
+
+export const metadata: Metadata = {
+  metadataBase: new URL("https://ideaspace.psyverse.fun"),
+  title: "Idea Space — a generator of human ideas and concepts | 概念空间",
+  description:
+    "Treat human concepts as a combinational lattice. Pick two ideas from anywhere — physics and poetry, biology and economics — and the room between them is where everything new comes from.",
+  keywords: [
+    "idea generator",
+    "concept combinator",
+    "concept graph",
+    "creative thinking tool",
+    "innovation map",
+    "idea synthesis",
+    "lateral thinking",
+    "combinatorial creativity",
+    "概念图谱",
+    "创意生成器",
+    "观念组合",
+    "灵感引擎",
+    "Psyverse",
+  ],
+  authors: [{ name: "Gewenbo", url: "https://psyverse.fun" }],
+  alternates: {
+    canonical: "/",
+    languages: { en: "/", "zh-CN": "/", "x-default": "/" },
+  },
+  openGraph: {
+    title: "Idea Space — every idea is two old ideas in a room.",
+    description:
+      "An interactive lattice of human concepts. Combine, recombine, generate.",
+    url: "https://ideaspace.psyverse.fun/",
+    siteName: "Idea Space",
+    type: "website",
+    locale: "en_US",
+    alternateLocale: ["zh_CN"],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Idea Space — every idea is two old ideas in a room.",
+    description: "Combine, recombine, generate.",
+  },
+  robots: { index: true, follow: true },
+  other: { "theme-color": "#0B0F1F" },
+};
+
+export default function RootLayout({ children }: { children: React.ReactNode }) {
+  return (
+    <html lang="en" className={`${grotesk.variable} ${inter.variable} ${mono.variable}`}>
+      <body>
+        <IdeaProvider>
+          <Nav />
+          {children}
+          <Footer />
+        </IdeaProvider>
+        <Script
+          src="https://analytics-dashboard-two-blue.vercel.app/tracker.js"
+          strategy="afterInteractive"
+        />
+      </body>
+    </html>
+  );
+}
