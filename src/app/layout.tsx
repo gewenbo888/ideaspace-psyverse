@@ -36,6 +36,7 @@ export const metadata: Metadata = {
     languages: { en: "/", "zh-CN": "/", "x-default": "/" },
   },
   openGraph: {
+    images: [{ url: "/opengraph-image.png", width: 1200, height: 630, alt: "Idea Space · 概念空间" }],
     title: "Idea Space — every idea is two old ideas in a room.",
     description:
       "An interactive lattice of human concepts. Combine, recombine, generate.",
@@ -46,6 +47,7 @@ export const metadata: Metadata = {
     alternateLocale: ["zh_CN"],
   },
   twitter: {
+    images: ["/twitter-image.png"],
     card: "summary_large_image",
     title: "Idea Space — every idea is two old ideas in a room.",
     description: "Combine, recombine, generate.",
