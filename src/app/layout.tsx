@@ -57,9 +57,44 @@ export const metadata: Metadata = {
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    name: "Idea Space — 概念空间",
+    url: "https://ideaspace.psyverse.fun/",
+    applicationCategory: "UtilitiesApplication",
+    operatingSystem: "Any",
+    isAccessibleForFree: true,
+    inLanguage: ["en", "zh-CN"],
+    description:
+      "A combinatorial lattice and generator of human concepts across physics, biology, economics, computation, and art.",
+    author: {
+      "@type": "Person",
+      name: "Gewenbo",
+      url: "https://psyverse.fun",
+      sameAs: ["https://psyverse.fun/payment", "https://psyverse.fun/pay"],
+    },
+    isPartOf: { "@type": "WebSite", name: "Psyverse", url: "https://psyverse.fun/" },
+    relatedLink: [
+      "https://bluefruit.psyverse.fun/",
+      "https://ai-for-money.psyverse.fun/",
+      "https://aha.psyverse.fun/",
+      "https://architect.psyverse.fun/",
+      "https://chainmind.psyverse.fun/",
+      "https://convergence.psyverse.fun/",
+      "https://ledger.psyverse.fun/",
+      "https://psyverse.fun/pay",
+      "https://psyverse.fun/payment",
+    ],
+  };
+
   return (
     <html lang="en" className={`${grotesk.variable} ${inter.variable} ${mono.variable}`}>
       <body>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+        />
         <IdeaProvider>
           <Nav />
           {children}
