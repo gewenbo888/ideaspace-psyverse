@@ -16,10 +16,10 @@ const ECOSYSTEM_LINKS = [
   { href: "https://platforms.psyverse.fun", en: "Platforms", zh: "发布矩阵" },
   { href: "https://psyverse-os.psyverse.fun", en: "Psyverse OS", zh: "主权OS" },
   { href: "https://genesis.psyverse.fun", en: "Genesis", zh: "文明推演" },
-  { href: "https://sovereign-ai.psyverse.fun/?src=ideaspace-psyverse", en: "Sovereign AI Hub (99 Tools)", zh: "Sovereign AI（99 工具）" },
+  { href: "https://sovereign-ai.psyverse.fun/?src=ideaspace-psyverse", en: "Sovereign AI Hub (130 Tools)", zh: "Sovereign AI（130 工具）" },
   { href: "https://psyverse.fun/atlas?src=ideaspace-psyverse", en: "Atlas", zh: "生态图谱" },
   { href: "https://psyverse.fun/pay?src=ideaspace-psyverse&sku=master", en: "Reality Sovereignty", zh: "《现实主权》" },
-  { href: "https://psyverse.fun/pay?src=ideaspace-psyverse&sku=sovereign-ai#arsenal", en: "All-97-Kit ($59)", zh: "97件套源码($59)" },
+  { href: "https://psyverse.fun/pay?src=ideaspace-psyverse&sku=sovereign-ai#arsenal", en: "All-128-Kit ($59)", zh: "128件套源码($59)" },
   { href: "https://psyverse.fun/payment?src=ideaspace-psyverse", en: "Settlement", zh: "官方收款" },
 ];
 
